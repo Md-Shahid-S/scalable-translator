@@ -1,0 +1,8 @@
+model:
+  name: "Helsinki-NLP/opus-mt-en-dra"
+  max_length: 512
+  beam_size: 4
+
+app:
+  host: "0.0.0.0"
+  port: 8000

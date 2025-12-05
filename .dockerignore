@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+.git
+.github
+.vscode
+nlp-env
+venv
+tests
+notebooks
+# Ignore the local data/cache to force a fresh download or mount
+data
